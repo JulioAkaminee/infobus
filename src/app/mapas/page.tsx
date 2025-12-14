@@ -1,4 +1,4 @@
-import Header from "@/components/header/header"
+import Header from "@/components/header/page"
 
 export default function Mapas(){
     return(

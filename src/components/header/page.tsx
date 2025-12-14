@@ -18,6 +18,10 @@ export default function Header() {
 
       {/* Navegação */}
       <nav className="flex gap-6 items-center">
+        <Link href="/" className="font-medium hover:text-[#1D4FC5] transition">
+         Home
+        </Link>
+        
         <Link href="/mapas" className="font-medium hover:text-[#1D4FC5] transition">
           Mapas
         </Link>
